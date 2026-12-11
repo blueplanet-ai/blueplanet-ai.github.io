@@ -254,6 +254,14 @@
 
 ## In-Car AI Assistant Benchmark
 
+### 1 December 2026 — watch-list check (data as of 1 December 2026)
+- Rivian: its Q3 2026 earnings presentation (29 October 2026, SEC Exhibit 99.2, slide 8) says Rivian expanded its Volkswagen joint venture, "licensing elements of our AI Voice Assistant technology". No Volkswagen vehicle, fees or timing disclosed. The Rivian entry note is updated, and the open watch-list item on Rivian licensing is replaced by "which Volkswagen Group vehicle first uses Rivian's assistant technology". Sources: Rivian (official) and TechCrunch (trade press).
+- VW Group China: CarNewsChina (25 November 2026) reports VW saying a voice assistant has run on CEA models since Q3 2026; VW has not confirmed it is the agentic assistant or that it is on the ID. AURA T6. Entry status and watch-list item updated; scores stay provisional.
+- SoundHound: Q3 2026 results (5 November 2026) list OASYS Edge as launched and report a minimum-guarantee agreement with an unnamed tier-one Chinese automotive supplier. No automaker deployment named; watch-list item updated.
+- GM: GM's own GM Forward release (21 October 2026) added as a source. The OnStar AI Assistant is still "in the coming months".
+- Rechecked with no material change: BMW beyond the iX3, Alexa Custom Assistant on NVIDIA DRIVE AGX, Huawei Active Suggestion 2.0, Mercedes C-Class, Ford and Volkswagen in 2027. Other entries remain as checked to 11 October 2026.
+- "Data as of" moved to 1 December 2026 on the page, the home card, the README and the citation. Home "What changed" gains an entry and drops its oldest row. Five sources added to the registry. No scores changed.
+
 ### 1 November 2026 — watch-list check (data as of 1 November 2026)
 - GM: announced its own assistant, the OnStar AI Assistant ("Hey OnStar"), on 21 October 2026. It reaches the 2027 Cadillac LYRIQ first by over-the-air update, then the Chevrolet Silverado 1500 and GMC Sierra 1500; a unified OnStar app follows in 2027. The GM entry, its use-case row and the watch-list item are updated. Sources: TechCrunch and The Letter Two (21 Oct 2026), both trade press.
 - Other watch-list items rechecked with no material change: VW Group China CEA agents, BMW beyond the iX3, SoundHound OASYS Edge, Alexa Custom Assistant on NVIDIA DRIVE AGX, Huawei Active Suggestion 2.0 (still Q1 2027), Mercedes C-Class, Ford and Volkswagen in 2027, and Rivian licensing. Other entries remain as checked to 11 October 2026.
