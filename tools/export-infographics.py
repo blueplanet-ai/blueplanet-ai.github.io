@@ -18,7 +18,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 CARDS = json.loads((ROOT / "tools/og-cards.json").read_text(encoding="utf-8"))
 FONTS = "https://fonts.googleapis.com/css2?family=Saira:wght@400;500;600;700&family=Newsreader:wght@400;500&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
 FAMILIES = ("Newsreader", "Saira", "IBM Plex Mono")
-HIDE = ".nav,.crumb,.idx,.rp{display:none!important}#glanceBody{width:1200px;margin:0}"
+HIDE = ".nav,.crumb,.idx,.rp,.ro-bar{display:none!important}#glanceBody{width:1200px;margin:0}"
 
 class QuietHandler(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *args):
