@@ -2,6 +2,9 @@
 
 ## Site-wide
 
+### 27 December 2026 — links to sister sites
+- **Home page:** the About section and a new footer column link to Blueprint Museum and Little Blue Atlas, Chuhee Lee's two 3D model sites. No report content changed.
+
 ### 4 November 2026 — section bar on every report
 - **Section bar:** all ten reports now share one pinned bar of section shortcuts. It is built by `assets/report-opener.js` from each page's "In this report" list, appears once that list scrolls away, marks the section being read and hides again near the top. Short bar labels come from `data-short` on the contents links. Added to Agentic AI and the Consumer, Media and Learning, Physical AI, Trip Discovery, One cabin several people, the In-Car AI Assistant Benchmark, the terminal benchmark and What people do on the move.
 - **Mega Trends and the Mobility Product Outlook:** their own sticky bars are replaced by an "In this report" list and the shared bar, so all reports match.

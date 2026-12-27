@@ -340,7 +340,8 @@ a.pub:hover .pub-title{color:var(--signal-deep);}
 .follow-band .acts a:hover{border-color:var(--plate-accent);}
 .follow-band .acts a:focus-visible{outline-color:var(--plate-accent);}
 .foot{background:var(--surface);border-top:1px solid var(--line);}
-.foot .inner{padding-block:30px 34px;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,3fr) minmax(0,3fr);gap:24px 40px;}
+.foot .inner{padding-block:30px 34px;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,3fr) minmax(0,3fr) minmax(0,3fr);gap:24px 40px;}
+@media (max-width:1000px){.foot .inner{grid-template-columns:repeat(2,minmax(0,1fr));}}
 @media (max-width:760px){.foot .inner{grid-template-columns:1fr;}}
 .foot .col{display:grid;gap:8px;align-content:start;font-size:15px;color:var(--ink-2);line-height:1.5;}
 .foot .col .eyebrow{margin-bottom:2px;}
@@ -725,6 +726,7 @@ table{font-size:9pt;min-width:0!important;width:100%!important}
     <div class="sec-head"><h2>About</h2><span class="eyebrow">Author and method</span></div>
     <div class="about">
       <p><b>Chuhee Lee</b> has spent over two decades in Silicon Valley translating emerging technology trends into tangible automotive products. Spanning software-defined vehicles, AI, autonomous driving, and in-vehicle user experiences, his work bridges the gap between advanced R&amp;D and real-world commercial applications. He leads a multidisciplinary organization focused on strategy, technology, and partnerships, collaborating with startups, tech leaders, and academia to transform complex problems into scalable mobility solutions. He anticipates the trajectory of automotive technology by analyzing shifts in consumer attention and macro trends. He holds an M.S. in Electrical Engineering from Stanford University and a B.S. in Electrical Engineering from Johns Hopkins University.</p>
+      <p>Outside this research, he also makes two sites of interactive 3D models: <a href="/blueprint-museum/">Blueprint Museum</a>, on great structures and machines, and <a href="/little-blue-atlas/">Little Blue Atlas</a>, dioramas of cities.</p>
       <p>These are personal research projects. The views are the author’s own and do not represent those of any employer or organization. No company covered sponsors, reviews or endorses this work.</p>
       <p>Research, source verification and drafting are carried out with several AI models, including Claude (Anthropic), Gemini (Google) and ChatGPT (OpenAI); topic selection, scores and conclusions are the author’s. Facts are sourced to official and primary sources first, then recognized studies, then specialist trade press, and every report lists its references. Each report and benchmark carries a change log and a next-refresh date (one-time briefs are not refreshed), and corrections are welcome via LinkedIn. The full method is on <a href="/method/">How this research is made</a>. To follow new editions and refreshes, use the <a href="/feed.xml">RSS feed</a>.</p>
       <p>Unless stated otherwise, reports are licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a>: share and adapt for non-commercial purposes with credit.</p>
@@ -761,6 +763,13 @@ table{font-size:9pt;min-width:0!important;width:100%!important}
   <div class="col">
     <span class="eyebrow">Site</span>
     <a href="#start">Start here</a><a href="#map">The map</a><a href="#publications">Publications</a><a href="#opportunities">Opportunities</a><a href="#about">About and method</a><a href="/method/">How this research is made</a><a href="/brief/">Daily brief (automated news)</a>
+  </div>
+  <div class="col">
+    <span class="eyebrow">More by Chuhee Lee</span>
+    <a href="/blueprint-museum/">Blueprint Museum</a>
+    <span>Interactive 3D models of great structures and machines</span>
+    <a href="/little-blue-atlas/">Little Blue Atlas</a>
+    <span>Interactive 3D dioramas of cities</span>
   </div>
   <div class="col">
     <span class="eyebrow">License</span>
